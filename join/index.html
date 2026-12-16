@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow"><title>Birdman Team Shipping Details | Jacked Vegans</title>
+<meta name="robots" content="noindex,nofollow"><title>Team Shipping Details | Jacked Vegans Media Team</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--green:#299a40;--green-d:#1f7a32;--ink:#0d0f0d;--muted:#5d655e;--paper:#f7f6f1;--line:#e3e1d8}
@@ -52,6 +52,8 @@ td a{color:var(--green-d);font-weight:600}
 body.dark{background:var(--ink);color:#fff}
 body.dark .top{border-bottom:1px solid #1f241f}
 .team-hero{text-align:center;padding:30px 0 40px}
+body.embed .top{display:none}
+body.embed .wrap{padding-top:50px}
 .team-hero h1{font-size:clamp(44px,9vw,92px);line-height:.95;margin:0 0 14px}
 .team-hero h1 span{color:var(--green)}
 .team-hero p{color:#9aa39b;font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:13px;margin:0}
@@ -65,7 +67,7 @@ a.member[href]:hover{transform:translateY(-3px);border-color:var(--green)}
 .member__ig{display:inline-flex;align-items:center;gap:6px;color:#7dd68f;font-weight:700;font-size:15px}
 </style></head>
 <body><header class="top"><img src="/logo.png" alt="Jacked Vegans"></header><div class="wrap"><h1>Team Shipping Details</h1>
-<p class="sub">Fill this in so we can get your Birdman protein shipped to you.</p>
+<p class="sub">Fill this in so we can get your protein shipped to you.</p>
 <form class="card" id="f" novalidate>
   <h2>You</h2>
   
@@ -108,7 +110,7 @@ f.addEventListener('submit',async e=>{
   if(!/^\S+@\S+\.\S+$/.test(data.email)){err.textContent='Please enter a valid email address.';return}
   btn.disabled=true;btn.textContent='Sending…';
   try{
-    const r=await fetch('https://birdman-team-form.julianhierro.workers.dev/submit',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(data)});
+    const r=await fetch('https://jv-media-team.julianhierro.workers.dev/submit',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(data)});
     const j=await r.json();
     if(!r.ok)throw new Error(j.error||'Something went wrong');
     f.hidden=true;document.getElementById('ok').hidden=false;window.scrollTo(0,0);

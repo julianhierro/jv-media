@@ -52,6 +52,8 @@ td a{color:var(--green-d);font-weight:600}
 body.dark{background:var(--ink);color:#fff}
 body.dark .top{border-bottom:1px solid #1f241f}
 .team-hero{text-align:center;padding:30px 0 40px}
+body.embed .top{display:none}
+body.embed .wrap{padding-top:50px}
 .team-hero h1{font-size:clamp(44px,9vw,92px);line-height:.95;margin:0 0 14px}
 .team-hero h1 span{color:var(--green)}
 .team-hero p{color:#9aa39b;font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:13px;margin:0}
@@ -68,7 +70,8 @@ a.member[href]:hover{transform:translateY(-3px);border-color:var(--green)}
 <div class="roster" id="roster"></div>
 <script>
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-fetch('https://birdman-team-form.julianhierro.workers.dev/roster.json').then(r=>r.json()).then(list=>{
+if(new URLSearchParams(location.search).has('embed')){document.body.classList.add('embed');const send=()=>parent.postMessage({jvMediaTeamHeight:document.documentElement.scrollHeight},'*');new ResizeObserver(send).observe(document.body);}
+fetch('https://jv-media-team.julianhierro.workers.dev/roster.json').then(r=>r.json()).then(list=>{
   document.getElementById('count').textContent=list.length+' members';
   document.getElementById('roster').innerHTML=list.map(m=>{
     const ini=m.name.split(/s+/).map(w=>w[0]).slice(0,2).join('').toUpperCase();
