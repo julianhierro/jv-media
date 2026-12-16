@@ -35,6 +35,34 @@ td a{color:var(--green-d);font-weight:600}
 .x{background:none;border:0;color:#b3261e;cursor:pointer;width:auto;padding:0;font-weight:600;text-transform:none;letter-spacing:0;font-size:14px}
 .x:hover{background:none}
 .scroll{overflow-x:auto;border-radius:14px;border:1px solid var(--line)}
+.eyebrow{display:block;font-weight:800;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--green);margin-bottom:8px}
+.hero-sm{margin:0 0 22px}
+.pill{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:700;font-size:14px}
+.btn--ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.btn--ghost:hover{background:var(--ink);color:#fff}
+.ships{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.ship{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column}
+.ship__head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:16px}
+.ship__name{font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-size:24px;line-height:1.1}
+.ship__ig{color:var(--green-d);font-weight:700;text-decoration:none;font-size:15px}
+.ship__label{font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.ship__addr{font-size:15px;line-height:1.55;background:var(--paper);border-radius:10px;padding:12px 14px;flex:1}
+.ship__foot{display:flex;justify-content:space-between;gap:10px;margin-top:14px;font-size:13px;color:var(--muted)}
+.ship__foot a{color:var(--muted);word-break:break-all}
+body.dark{background:var(--ink);color:#fff}
+body.dark .top{border-bottom:1px solid #1f241f}
+.team-hero{text-align:center;padding:30px 0 40px}
+.team-hero h1{font-size:clamp(44px,9vw,92px);line-height:.95;margin:0 0 14px}
+.team-hero h1 span{color:var(--green)}
+.team-hero p{color:#9aa39b;font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:13px;margin:0}
+.roster{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}
+.member{display:flex;flex-direction:column;align-items:center;text-align:center;background:#151915;border:1px solid #232823;border-radius:20px;padding:32px 20px 26px;color:#fff;text-decoration:none;transition:transform .15s,border-color .15s}
+a.member[href]:hover{transform:translateY(-3px);border-color:var(--green)}
+.avatar{position:relative;width:112px;height:112px;border-radius:50%;background:linear-gradient(135deg,#299a40,#1f7a32);display:grid;place-items:center;margin-bottom:18px;box-shadow:0 0 0 4px #0d0f0d,0 0 0 6px var(--green);overflow:hidden}
+.avatar span{font-family:Anton,Impact,sans-serif;font-size:40px;letter-spacing:.02em}
+.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.member__name{font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-size:26px;line-height:1.05;margin-bottom:8px}
+.member__ig{display:inline-flex;align-items:center;gap:6px;color:#7dd68f;font-weight:700;font-size:15px}
 </style></head>
 <body><header class="top"><img src="/logo.png" alt="Jacked Vegans"></header><div class="wrap"><h1>Team Shipping Details</h1>
 <p class="sub">Fill this in so we can get your Birdman protein shipped to you.</p>
